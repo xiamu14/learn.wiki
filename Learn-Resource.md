@@ -1,10 +1,10 @@
 ## 电子书
 
-1.《Web 开发实战》https://www.kancloud.cn/dennis/javascriptmethod
-2.《单页Web应用：JavaScript从前端到后端》http://download.csdn.net/download/epubitbook/8720475
-3. 《基于 MVC 的 Javascript Web 富应用开发》
-4. 《SPA 设计与架构 理解单页面 web 应用》
-5. [TodoMVC](http://todomvc.com/) - 一个包含各种现代前端开发技术实现 Todo 应用的实例网站
+1.《Web 开发实战》https://www.kancloud.cn/dennis/javascriptmethod  
+2.《单页Web应用：JavaScript从前端到后端》http://download.csdn.net/download/epubitbook/8720475  
+3. 《基于 MVC 的 Javascript Web 富应用开发》  
+4. 《SPA 设计与架构 理解单页面 web 应用》   
+5. [TodoMVC](http://todomvc.com/) - 一个包含各种现代前端开发技术实现 Todo 应用的实例网站  
 
 ### 总结:
 每本书怎么用，什么时候用最好根据自己的能力来做出判断。下面则是我根据每本书的内容做出的粗浅建议：
